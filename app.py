@@ -149,19 +149,19 @@ def generate_plan(days, season):
 # STREAMLIT INTERFACE
 
 st.title("AJ Kalinga Meal Planner")
-custom_ulam = st.text_area("Add custom ulam (separate with commas)")
+custom_ulam = st.text_area("Maglagay ng ulam na nais niyong idagdag (Ipaghiwalay gamit ang comma)")
 
 season = st.selectbox(
-    "Select Season",
+    "Pumili ng season",
     ["summer", "rainy", "all"]
 )
 
 days = st.slider(
-    "Number of Days",
+    "Bilang ng araw na gagawan ng meal plan",
     7, 30, 30
 )
 
-if st.button("Generate Meal Plan"):
+if st.button("Gumawa ng Meal Plan"):
 
     # ADD CUSTOM ULAM
     if custom_ulam:
