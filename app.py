@@ -43,13 +43,13 @@ vegetables = ["Ginisang Kangkong",
 "Pipino Salad",
 "Ginisang Patola",
 "Ginisang Upo",
-"Ginisang Labanos",
+"Blanched Kamote",
 "Ginisang Sigarilyas",
 "Ginisang Puso ng Saging",
 "Blanched Kangkong",
 "Ginisang Mustasa",
 "Steamed Okra",
-"Ginisang Kamote Tops", "Blanched petchay"]
+"Ginisang Kamote Tops", "Blanched petchay", "Ginisang Kamote Tops]
 
 fruits = {
     "Banana": {"season": "all"},
